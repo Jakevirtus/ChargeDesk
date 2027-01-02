@@ -2,7 +2,7 @@
 
 **ChargeDesk 1.4.2** — компактный виджет для Windows 10 и 11 (x64), который отображает заряд и способ подключения периферийных устройств.
 
-[Скачать ChargeDesk 1.4.2](https://github.com/Jakevirtus/ChargeDesk/releases/tag/v1.4.2) · [Последний релиз](https://github.com/Jakevirtus/ChargeDesk/releases/latest)
+[Скачать ChargeDesk 1.4.2](https://github.com/Jakevirtus/ChargeDesk/releases/tag/v1.4.2) · [Последний релиз](https://github.com/Jakevirtus/ChargeDesk/releases/latest) · [Альтернативное скачивание через Google Диск](https://drive.google.com/drive/folders/1oDfj-uyfiDC5h6wKZ-bFuS7wRhlM2UJv)
 
 ## Возможности
 
@@ -15,8 +15,8 @@
 
 ## Установка
 
-1. Откройте [Releases](https://github.com/Jakevirtus/ChargeDesk/releases/latest).
-2. Скачайте `ChargeDesk_Setup_1.4.2_x64.exe` из раздела **Assets**.
+1. Откройте [Releases](https://github.com/Jakevirtus/ChargeDesk/releases/latest) или [резервную папку на Google Диске](https://drive.google.com/drive/folders/1oDfj-uyfiDC5h6wKZ-bFuS7wRhlM2UJv).
+2. Скачайте `ChargeDesk_Setup_1.4.2_x64.exe` из раздела **Assets** на GitHub или из папки Google Диска.
 3. Запустите установщик. При обновлении закройте старую копию ChargeDesk через «Выход» в меню виджета или трея.
 
 Установщик включает необходимые компоненты. Отдельно устанавливать Python или Inno Setup не требуется. Для мониторинга устройств не нужны Интернет, учётная запись или сервер разработчика. Настройки сохраняются локально при обновлении.
@@ -47,4 +47,4 @@ b55b1cacf2913e281885086c1b80aebf4beb0592381cedf227bf5b1d060c2346
 
 ## О репозитории
 
-Этот репозиторий предназначен для распространения готовых установщиков и информации о релизах. Исходный код приложения не публикуется. Для установки скачивайте EXE из раздела Assets, а не автоматически сформированные архивы документации GitHub.
+Этот репозиторий предназначен для распространения готовых установщиков и информации о релизах. Исходный код приложения не публикуется. Для установки скачивайте EXE из раздела Assets или резервной папки на Google Диске, а не автоматически сформированные архивы документации GitHub.
